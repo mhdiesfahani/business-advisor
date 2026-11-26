@@ -1,0 +1,93 @@
+# Market context: Iran
+_Draft by research domain 14; verified by V7. last_verified: 2026-11-26 (every claim below, unless its tag says otherwise). Claim format: [grade | source id | data date]. Grades: B = official statistics read at source, or large measurement/industry data with disclosed method; C = single study, secondary reporting of official data, or partly disclosed method. Nothing here is grade A or D. Iranian months are given with their calendar span (e.g. Mehr 1405 = 23 Sep-22 Oct 2026). Facts about Iran are volatile (war, shutdowns, currency swings): re-check anything older than about 4 weeks before giving advice that depends on it._
+
+## Snapshot (dated)
+_last_verified: 2026-11-26_
+- Iran is in an acute crisis in 2026: a near-total nationwide internet shutdown from 8 Jan 2026 (about 19-20 days), a second from 28 Feb 2026 when US and Israeli strikes began, partial return from 26-27 May 2026 after 87 days. A near-total shutdown also hit in June 2025. [B | cloudflare2026iranrestored, ioda2026tieredinternet, freedomhouse2025iran | Jan-May 2026; Jun 2025]
+- A US naval blockade of Iranian ports was reimposed in July 2026 after a short-lived ceasefire collapsed (Euronews). [C | euronews2026rialsept | 2 Sep 2026]
+- Year-on-year (point-to-point) CPI inflation 88.7% in Mehr 1405 (23 Sep-22 Oct 2026); 12-month average 76.8%; monthly 4.4% (Statistical Centre of Iran, SCI, read at source). [B | sci2026cpimehr1405 | Mehr 1405, published early Nov 2026]
+- Free-market dollar about 2.71-2.74 million rials on 2 Nov 2026 vs CBI official 1,879,158 rials the same day (free about 45% higher). That 45% is the gap between the free and official rates on one day, not a change over time; from just above 2.5m on 29 Sep to 2.71-2.74m on 2 Nov the free rate rose about 8-10%. No later rate verified. [C | trend2026cbirates | 2 Nov 2026]
+- Rule for the advisor: any Iranian price, rate or access claim carries a date. If the user's data is newer, trust the user.
+
+## Macroeconomy and inflation
+_last_verified: 2026-11-26_
+- Three different "inflation" numbers circulate. Keep them apart: (a) point-to-point / year-on-year (نقطه به نقطه): this month vs the same month a year ago; (b) "annual" (سالانه): 12-month average vs the previous 12-month average; (c) monthly. English outlets mix the labels: Trading Economics shows 87.9% for July 2026 labelled "annual", but that is SCI's year-on-year figure for Tir 1405. [B | sci2026cpitimeseries | to Mehr 1405; C | tradingeconomics2026iraninflation | page read 2026-11-26]
+- SCI Mehr 1405: year-on-year 88.7% (Shahrivar 89.8%), 12-month average 76.8% (Shahrivar 73.6%), monthly 4.4%. Urban year-on-year 85.5%, rural 107.0%. Food and beverages +112.6% year-on-year; education +23.5% in the month. [B | sci2026cpimehr1405 | Mehr 1405]
+- SCI year-on-year path: 52.6% (Azar 1404, to 21 Dec 2025), 68.1% (Bahman 1404, to 19 Feb 2026), 73.5% (Farvardin 1405), 83.9% (Ordibehesht), 88.6% (Khordad, to 21 Jun 2026), 87.9% (Tir), 89.0% (Mordad), 89.8% (Shahrivar), 88.7% (Mehr). 12-month average: 62.0% (Khordad) to 76.8% (Mehr). [B | sci2026cpitimeseries | Azar 1404-Mehr 1405]
+- SCI vs Central Bank of Iran (CBI), Khordad 1405 (22 May-21 Jun 2026): year-on-year 88.6% (SCI) vs 83.1% (CBI); 12-month average 62.0% vs 57.7%. Euronews attributes gaps to basket, weights and sampling. This is one month's comparison; cbi.ir refuses automated access, so CBI figures are second-hand. A claim that CBI covers urban households only is UNVERIFIED. Use a range, not a single number. [C | euronews2026iraninflationjune | Jun 2026]
+- Category year-on-year, Khordad 1405 (Jun 2026): red meat and poultry 178%, milk, cheese and eggs 152%, bread and cereals 139%, transport 103%. [B | sci2026cpitimeseries | Jun 2026]
+- Goods vs services, Mehr 1405: goods +119.4% year-on-year vs services +48.3%; rent +33.4%; hotels and restaurants +108.0%. 12-month inflation by expenditure decile: 74.8% (richest decile) to 85.8% (2nd decile). [B | sci2026cpimehr1405, sci2026cpitimeseries | Mehr 1405]
+- IMF: Euronews (30 Jun 2026) cites an IMF projection of about 68.9% average inflation and about -6.1% real GDP for 2026, edition not named. The IMF site refused access; SCI's 12-month average already exceeds 68.9%. UNVERIFIED at the IMF; treat as stale. [C | euronews2026iraninflationjune | forecast, before Jun 2026]
+- Purchasing power: the 2026 minimum wage (166.255 million rials a month, per ILNA) covered about 37% of a minimum household basket of about 450 million rials, a figure put forward by labour representatives at the Supreme Labour Council (13 Mar 2026). Iran International reports workers and pensioners describing income lasting days, not weeks (anecdotes). [C | euronews2026iraninflationjune | Mar-Jun 2026; iranintl2026inflationoct | Nov 2026]
+
+## Prices and price perception
+_last_verified: 2026-11-26_
+- Exchange-rate path (free market, rials per USD): about 1.35m (March 2026); about 1.72m after the 28 Feb strikes; about 1.525-1.53m after the ceasefire/MOU; 2.1-2.2m on 2 Sep; above 2.5m on 29 Sep; 2.71-2.74m on 2 Nov. The dollar price roughly doubled March-Nov 2026 (the rial lost about half its dollar value). Euronews' "rial lost 60-63% since March" (2 Sep) does not match its own rates (rial -36 to -39% by then). [C | euronews2026iraninflationjune, euronews2026rialsept, ap2026rialsep29, trend2026cbirates | Mar-Nov 2026]
+- Official vs free: the CBI published USD at 1,879,158 rials on 2 Nov 2026, the same figure used in the SANA exchange-centre system; the free rate was about 44-46% higher that day. Euronews wrote on 2 Sep that the free rate was "more than double" the official rate, without naming which official rate; unresolved. Reports of 3-4 parallel rates turned up only in undated snippets: UNVERIFIED. [C | trend2026cbirates, euronews2026rialsept | Sep-Nov 2026]
+- Price-setting evidence (Iran-specific, archival): 84 million monthly price observations from Refah chain stores (about Nov 2000-Oct 2017) show prices last no more than about 2.5 months on average and at least 47% of goods change price each month; price-change frequency rises with inflation, with the effect weakening past 18% inflation; liquidity, GDP and FX growth also raise frequency and size. Authors conclude stickiness is weak. [C | madanizadeh2021refah | 2000-2017]
+- SCI consumer-price micro data 2006-2022: short-run inflation moves price-change frequency and size more than depreciation does; FX effects grow over longer horizons and matter for frequency only at high depreciation; expected inflation matters independently. Working paper, abstract only. [C | aziminia2025pricingfx | 2006-2022]
+- Goods prices rise much faster than services prices in 2026 (goods 119% vs services 48% year-on-year, Mehr 1405). [B | sci2026cpimehr1405 | Mehr 1405]
+- Dollarised reference prices (quoting or anchoring prices to the dollar or gold): widely described by practitioners but NOT documented in any source opened. Judgment, not evidence.
+- Price perception under 80-90% inflation (do customers still read prices as "fair"?): no peer-reviewed study found. Only anecdotes: a palm-sized flat bread quoted at 400,000 rials; a Tabriz poultry seller down from about 70 chickens a day to 12. [C | iranintl2026inflationoct | Nov 2026]
+
+## Consumer trust and referral
+_last_verified: 2026-11-26_
+- Generalised trust is low in the one source opened: in the WVS Wave 7 Iran file (2020), 222 of 1,499 respondents (14.8%) chose "most people can be trusted", 1,274 (85%) "need to be very careful". Unweighted case counts; the catalog warns they are not population estimates. [C | wvs2020iranwave7 | 2020]
+- eNAMAD (enamad.ir) is an electronic trust symbol granted by the Electronic Commerce Development Center that verifies the owner's identity and business location; the business stays responsible for its activity. A Dec 2017 legal summary says the 19 Feb 2017 executive regulation requires anyone selling goods or services online to hold a business licence, applied for through the same portal (address, criminal-record certificate, tax compliance certificate, ID, etc.), issued within about 15 days. Neither source says eNAMAD itself is mandatory. [C | enamad2026about | page read 2026-11-26; legalmondo2017iranonline | Dec 2017]
+- Whether eNAMAD is a legal precondition for a payment gateway: contradicted in search snippets; eNAMAD's own FAQ and laws pages could not be read. UNVERIFIED.
+- Word of mouth and trust: Hajli (Information Technology & People, 2019/2020; n=512, urban Iran) finds institution-based trust influences social-media communication, which is associated with higher social-commerce purchase intention. Cross-sectional PLS survey; effect size not seen. Other Iranian Instagram-commerce surveys are low-tier and not used. [C | hajli2019valence | data 2018 or earlier]
+- "Iranians trust referrals more than ads" is plausible and common in practitioner talk; no comparative study was opened. Judgment only.
+
+## Channels (social, messaging, marketplaces, search, maps)
+_last_verified: 2026-11-26_
+- Block status: Telegram filtered since April 2018; Instagram and WhatsApp blocked in September 2022; WhatsApp and Google Play restrictions lifted in December 2024; YouTube, Facebook, X and TikTok blocked through May 2025. After the 2026 shutdown, Instagram and YouTube were "heavily restricted" (AP, 28 May 2026). WhatsApp's status in 2026 is not verified. [B | freedomhouse2023iran | to May 2023; freedomhouse2025iran | to May 2025; C | ap2026shutdownreturn | May 2026]
+- VPN/circumvention use among internet users 15+: 78.6% (telephone survey n=1,203, June 2025, commissioned by the Tehran E-Commerce Association) vs 74.4% (in-person n=4,060, 15-21 June 2026, commissioned by the ICT ministry). Different commissioners and methods: not a clean trend. VPN use outside licensed channels can bring fines or prison (ICT ministry, Oct 2022), so self-reports may understate it. [C | filterwatch2026julysurvey | Jun 2025, Jun 2026; B | freedomhouse2023iran | Oct 2022]
+- Domestic vs global platforms (June 2026): 71.5% use international platforms alone or with domestic ones; 24% use only domestic; 4h03m average daily internet use (about 2h05m on international platforms, 1h37m on domestic). Instagram/WhatsApp/Telegram shares were not broken out. [C | filterwatch2026julysurvey | Jun 2026]
+- Last app-level usage numbers (ISPA, government-owned polling arm of ISNA): daily use among government-university students (May 2024): Telegram 89.5%, Instagram 85.7%, WhatsApp 66.7%, Eitaa 38.4%, Rubika 29.6%, Bale 20.8%. General-population poll (September, presumably 2024; sample size not reported): Instagram 56%, Telegram 39.3%, WhatsApp 33.3%, Eitaa and Rubika each above 28%. Students are not the population and both pre-date the 2026 shutdowns. [C | iranintl2024ispapoll | 2024]
+- During the April 2026 shutdown, 20 interviewees (purposive, 14-25 Apr 2026, not representative) used domestic apps out of necessity: Bale most, Eitaa and Rubika as emergency substitutes, Soroush Plus rarely; Instagram-based sellers lost their audiences; VPN data cost about USD 0.88-17.65 per GB (converted at 170,000 tomans per dollar). [C | filterwatch2026maylived | Apr 2026]
+- Rubika advertising: unnamed citizens told Iran International a 15-minute ad slot cost about 63 million tomans (about USD 359) (May 2026); not verified by the outlet. [C | iranintl2026rubika | May 2026]
+- Instagram-based shops: AP profiles a 30,000-follower Instagram studio with no sale in months, sponsors unwilling to pay for content that cannot be posted, and Digikala laying off about 200 staff (about 3%). Anecdotal, selected cases. [C | ap2026shutdownbusiness | 1 May 2026]
+- Divar, Sheypoor, Digikala, Torob, Snapp, Snappfood: no current usage, traffic or share figures in any source opened. NOT documented here.
+- Search: Google Search and Images (domestic content only) were restored on the National Information Network (IODA, Apr 2026); domestic engines (Zarebin, Bertina) were judged slow and poor by interviewees. No usage-share data. [B | ioda2026tieredinternet | Apr 2026; C | filterwatch2026maylived | Apr 2026]
+- Maps: Neshan's CEO said GPS spoofing cut daily users 15% and navigation 20% (Aug 2025); Google Maps was also disrupted. Google Maps is not on the national network; its use rose only through "Internet Pro" (Apr 2026). Balad and Neshan are domestic; no share data. [C | alMonitor2025gpsneshan | Aug 2025; B | ioda2026tieredinternet | Apr 2026]
+- Internet reliability: on 26 May 2026 traffic reached about 40% of the 2026 peak (Cloudflare); on 28 May NetBlocks put connectivity at about 86% of pre-cutoff and Kentik traffic at about 40% (different measures); Kentik still showed traffic below pre-8-January levels on 23 Jul 2026. "Internet Pro" (unveiled 14 Apr 2026) gives selective unfiltered access to state actors and authorised businesses; others have only the national network; a Tehran e-commerce trade group called the tiering "an abuse". Shutdown cost estimate: USD 30-40 million a day (a Chamber of Commerce member); about 10 million jobs depend on connectivity (Communications Minister). [B | cloudflare2026iranrestored, ioda2026tieredinternet | Apr-May 2026; C | ap2026shutdownreturn, ap2026shutdownbusiness, filterwatch2026julysurvey | May-Jul 2026]
+
+## Payments
+_last_verified: 2026-11-26_
+- Domestic card rails (Shaparak, card-to-card, PSP gateways): no official source could be opened (cbi.ir refuses automated access). A secondary report (not opened) says the CBI raised card-to-card daily caps on 2 Mar 2026 (about 150 million rials). UNVERIFIED; re-check, they change often.
+- Foreign rails: assume international cards (Visa, Mastercard) and foreign processors (Stripe, PayPal) are not available to Iranian residents; confirm per tool. (judgment, no verified source)
+- Bank-card service disruption (13 Jun 2026) was reported in a search snippet only. UNVERIFIED.
+- Tax-side tooling: INTA's site runs a taxpayer portal (my.tax.gov.ir), VAT registration "stages" (an 11th stage was called in late 1405) and POS/taxpayer-system sections. [D | intamedia2026taxhome | page read 2026-11-26]
+
+## Legal and regulatory for online business and advertising
+_last_verified: 2026-11-26_
+- Electronic Commerce Act: adopted 17 Oct 2003, in force 24 Oct 2003 (WIPO Lex). What it covers (consumer protection in distance selling, marketing rules, personal data, penalties) is reported by secondary sources but the text was not opened: UNVERIFIED. Article numbers differ across secondary sources; read the text before citing an article. [C | wipo2003iranecommerceact | 2003]
+- Online business licence: required to run a business, online or not (Union System Act, per a 2017 legal summary); online businesses apply through enamad.ir and the Electronic Commerce Development Center under the 2017 regulation. Whether informal Instagram sellers are in or out of this regime in practice is NOT documented in what was opened. [C | legalmondo2017iranonline | Dec 2017]
+- Instagram's legal status: blocked since Sept 2022; using it, including for business, depends on VPN. The ICT ministry said in Oct 2022 that selling or using illegal VPNs could bring fines or prison; state media report arrests for illegal VPN or Starlink use (AP, May 2026). [B | freedomhouse2023iran | 2022-2023; C | ap2026shutdownbusiness | 1 May 2026]
+- "Internet User Protection Bill" (cyberspace regulation): not approved by parliament, but parts were implemented by the Supreme Council of Cyberspace without a parliamentary vote (Freedom House, coverage to May 2023). Status in 2025-2026 UNVERIFIED. [B | freedomhouse2023iran | to May 2023]
+- VAT: sources disagree (9% vs 10%); INTA's site gives no rate. UNVERIFIED; do not state a rate. Any claim that "Instagram sellers must register at my.tax.gov.ir" is UNVERIFIED. [D | intamedia2026taxhome | page read 2026-11-26]
+- Consumer Protection Law text and advertising code: not opened.
+
+## What is NOT reliably documented
+_last_verified: 2026-11-26_
+- Current usage shares of Instagram, WhatsApp, Telegram, Divar, Digikala, Torob, Snapp (post-2024); WhatsApp's block status in 2026.
+- Dollarised reference pricing and consumer reaction to price changes in 2026.
+- Whether eNAMAD is mandatory for gateways today; current Shaparak/card-to-card limits; VAT rate and tax rules for online sellers; 2025-2026 status of the cyberspace bill.
+- CBI (cbi.ir) and IMF pages refuse automated access; CBI inflation and IMF forecasts are second-hand. Free-market rates after 2 Nov 2026 not verified.
+- Any peer-reviewed study of marketing effectiveness (ad ROI, pricing tests) for Iranian SMEs.
+
+## Implications for marketing advice
+_last_verified: 2026-11-26_
+Evidence-based:
+- E: Treat inflation as a range (CBI vs SCI) and state which definition; in late 2026 plan on year-on-year about 85-90% with monthly about 4%, and re-check monthly. [B for SCI figures; C for the CBI range]
+- E: Goods prices are rising more than twice as fast as services prices; goods-heavy businesses need more frequent repricing than service businesses. [B]
+- E: Prices in Iran change often even in normal times, and more at high inflation; a "fixed price list for months" is not the norm in the Refah store data. [C]
+- E: Channel risk is the first-order risk: three near-total shutdowns in 13 months (June 2025, Jan 2026, Feb-May 2026). Keep channels that work on the national network (domestic apps, the business's own phone and address lists, domestically reachable marketplaces). [B]
+- E: Do not rely on single published usage shares; the last decent app-level numbers are from 2024 and are for students. [C]
+Judgment (not tested):
+- J: Plan on domestic payment rails and tools; foreign card networks, processors and self-serve foreign ad platforms are generally not available to an Iran-based business (no verified source; confirm per tool).
+- J: Quote prices with a validity date and a rule tying them to a reference (dollar, gold, input cost); re-quote often. Plausible from the price-setting data; no customer-reaction evidence.
+- J: Collect customer phone numbers and addresses early so the business is not dependent on one platform.
+- J: Show verifiable trust signals (eNAMAD where applicable, address, real reviews) because generalised trust is low; the WVS figure is weak evidence.
+- J: Referral and personal recommendation are likely strong levers; no Iran-specific comparison with ads was found.
+- J: Currency-exchange, import/export and construction businesses face rate and legal-status issues (multiple rates, licensing) that this research does not cover: ask for current regulation, do not guess.

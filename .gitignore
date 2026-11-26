@@ -1,0 +1,6 @@
+.DS_Store
+dist/
+*.zip
+# Your business profiles and decision logs stay local
+business-advisor/context/businesses/*
+!business-advisor/context/businesses/.gitkeep
